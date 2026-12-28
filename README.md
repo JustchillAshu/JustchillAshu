@@ -31,8 +31,6 @@ I'm a QA Analyst and WordPress specialist at **Wbcom Designs** in Lucknow, India
 
 Also integrations with BuddyPress, BuddyBoss, LearnDash and WooCommerce.
 
-<sub>Team products at [Wbcom Designs](https://wbcomdesigns.com).</sub>
-
 ## Passion project: [WP-Mangaverse](https://github.com/JustchillAshu/wp-mangaverse)
 
 A manga, manhwa and webtoon platform for WordPress, with a fast reader, chapter uploads, synced progress, and paid chapters through WooCommerce.
